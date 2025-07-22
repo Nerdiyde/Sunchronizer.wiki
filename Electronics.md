@@ -9,3 +9,5 @@
 # Wind Sensor?
 
 # Power supply
+
+# Cable routing
