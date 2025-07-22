@@ -1,4 +1,5 @@
 # Preparing the control PCB
+## Assembly aid
 
 # Preparing the Accelerometer
 
