@@ -2,6 +2,8 @@
 
 # Preparing the Accelerometer
 
+# Preparing the rotation endstops
+
 # Preparing the cables
 
 # GPS Sensor? For what?
