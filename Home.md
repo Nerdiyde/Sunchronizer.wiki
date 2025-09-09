@@ -1,5 +1,8 @@
 Welcome to the Sunchronizer wiki!
 
+# What is the Sunchronizer?
+
+# "Is it worth it?"
 
 # Pictures
 
